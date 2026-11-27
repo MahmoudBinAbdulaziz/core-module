@@ -1,0 +1,2 @@
+Hello from source file.
+This content should be copied to dest.txt using streams.
